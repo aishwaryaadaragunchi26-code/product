@@ -1,5 +1,5 @@
 import sys
-def shopping(name, product, days)
+def shopping(name, product, days):
 
 if days <= 7:
     print("Product is eligible")
