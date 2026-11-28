@@ -1,5 +1,5 @@
-name = input("Enter a customer name:")
-product = input("Ente a product name:")
+name = float(input("Enter a customer name:"))
+product = float(input("Ente a product name:"))
 days = int(input("Enter number of days:"))
 
 if days <= 7:
