@@ -7,5 +7,5 @@ if days <= 7:
 else:
     print("Product is not eligible")
 
-print("Customer Name", name)
-print("Product Name", product)
+print("Customer Name", Aishu)
+print("Product Name", bag)
