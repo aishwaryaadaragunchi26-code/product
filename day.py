@@ -1,6 +1,6 @@
-name = input("Enter a customer name:", Aishu)
-product = input("Enter a product name:", Bag)
-days = int(input("Enter number of days:", 3))
+name = input("Enter a name:")
+product = input("Enter a product name:")
+days = int(input("Enter number of days:"))
 
 if days <= 7:
     print("Product is eligible")
