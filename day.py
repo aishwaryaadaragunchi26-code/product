@@ -1,8 +1,7 @@
-import sys
-name = sys.argv[1]
-product = sys.argv[2]
-days = sys.argv[3]
-if (days <= 7):
+name = input("Enter a customer name:")
+product = input("Ente a product name:")
+days = input("Enter number of days:")
+if days <= 7:
     print("Product is eligible")
 else:
     print("Product is not eligible")
