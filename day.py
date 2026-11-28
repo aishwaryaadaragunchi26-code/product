@@ -1,14 +1,17 @@
 import sys
-def shopping(name, product, days):
-    reutrn
 
-    if days <= 7:
+name = sys.argv[1]
+product = sys.argv[2]
+days = int(sys.argv[3])
+
+if days <= 7:
     print("Product is eligible")
-    else:
+else:
     print("Product is not eligible")
 
-    if __name__ == __"main"__:
-        print("Customer Name", name)
-        print("Product Name", product)
+print("Customer Name:", name)
+print("Product Name:", product)
+print("Number of Days:", days)
+
 
 
