@@ -8,4 +8,4 @@ else:
     print("Product is not eligible")
 
 print("Customer Name", name)
-print("Product Name", name)
+print("Product Name", product)
