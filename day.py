@@ -1,9 +1,8 @@
 import sys
 def shopping(name, product, days):
-
-if days <= 7:
+    if days <= 7:
     print("Product is eligible")
-else:
+    else:
     print("Product is not eligible")
 
 print("Customer Name", name)
