@@ -1,6 +1,7 @@
 name = input("Enter Name:")
 product = input("Enter product name:")
-days = input("Enter number of days:")
+days = int(input("Enter number of days:"))
+
 if days <= 7:
     print("Product is eligible")
 else:
